@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1021586684873",
+    "project_id": "app-pasito-a-pasito",
+    "storage_bucket": "app-pasito-a-pasito.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1021586684873:android:7e47a8ef12cf99b7c84618",
+        "android_client_info": {
+          "package_name": "com.example.practica05"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYe5bzVCQDxRGS_oDJT6TiCP3eYDw4yQY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
